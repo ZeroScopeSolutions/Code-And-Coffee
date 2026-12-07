@@ -25,6 +25,14 @@ cur.execute('''CREATE TABLE IF NOT EXISTS employees (
 '''
     )
 
+(''' CREATE TABLE IF NOT EXISTS machines (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    model TEXT NOT NULL,
+    purchase_date DATE NOT NULL
+    '''
+)
+
 machines = shop.cursor()
 
 
