@@ -1,38 +1,47 @@
-# Project 3: Quiz Game
+# Quiz Game
 
-**Difficulty: Beginner**
+A beginner Python project in which you build a short question-and-answer game and keep track of the player's score.
 
-## Goal
-Create a short quiz that asks questions, checks the user's answers, and keeps track of a score.
+## Project Goals
 
-## Example run
+Complete the starter exercise in `main.py` to:
 
-~~~text
-What is the keyword used to define a function in Python? def
-Correct!
-What data type is used for True or False? string
-Not quite. The answer is bool.
-Your score: 1 out of 2
-~~~
+1. Start a score counter.
+2. Ask the player at least three questions.
+3. Check each response against the correct answer.
+4. Increase the score when an answer is correct.
+5. Display the player's final score.
+
+## Concepts Covered
+
+- Variables and numeric counters
+- User input with `input()`
+- Comparing values
+- Conditional statements with `if`
+- Updating a variable
+- Displaying results with `print()`
 
 ## Requirements
-- Create at least three questions.
-- Ask the user each question.
-- Check each response using conditional statements.
-- Add one point for every correct answer.
-- Display the final score.
 
-## Starter file
-Open `main.py` and complete the TODO comments.
+- Python 3
+- No third-party packages
 
-## Concepts to practice
-- Variables
-- `input()`
-- Conditional statements
-- Comparisons
-- Updating a score
+## Run the Project
 
-## Extra challenges
-- Make answers case-insensitive using `.lower()`.
-- Give the user feedback for each answer.
-- Add more questions or a way to play again.
+```bash
+python main.py
+```
+
+On systems using `python3`, run `python3 main.py`.
+
+> **Note:** This is a guided starter project. The question logic is represented by TODO comments in `main.py` and must be implemented as part of the exercise.
+
+## Ideas to Extend the Project
+
+- Add more questions.
+- Accept answers without case sensitivity.
+- Show whether each answer was correct.
+- Calculate and display a percentage score.
+
+---
+Part of the Code and Coffee beginner Python projects.

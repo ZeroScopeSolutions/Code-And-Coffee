@@ -1,35 +1,43 @@
-# Project 2: Simple Calculator
+# Simple Calculator
 
-**Difficulty: Beginner**
+A beginner Python project that guides you through building a command-line calculator. The starter file contains TODO comments describing the functionality to implement.
 
-## Goal
-Build a calculator that asks for two numbers and an operation, then displays the result.
+## Project Goals
 
-## Example run
+Build a calculator that:
 
-~~~text
-Enter the first number: 12
-Enter the second number: 4
-Choose an operation (+, -, *, /): *
-Result: 48.0
-~~~
+1. Accepts two numbers from the user.
+2. Asks the user to select addition (`+`), subtraction (`-`), multiplication (`*`), or division (`/`).
+3. Uses conditional statements to perform the selected operation.
+4. Prevents division by zero.
+5. Displays the result or a helpful error message.
+
+## Concepts Covered
+
+- User input with `input()`
+- Converting input to numeric values with `float()`
+- Arithmetic operators
+- Conditional logic with `if`, `elif`, and `else`
+- Basic input validation and error handling
 
 ## Requirements
-- Ask the user for two numbers.
-- Ask which operation they want to use: `+`, `-`, `*`, or `/`.
-- Use conditional statements (`if`, `elif`, `else`) to choose the operation.
-- Display the result.
-- Handle division by zero with a helpful message.
 
-## Starter file
-Open `main.py` and complete the TODO comments.
+- Python 3
+- No third-party packages
 
-## Concepts to practice
-- `input()` and numeric conversion with `float()`
-- Variables and arithmetic operators
-- `if` / `elif` / `else`
-- Basic input validation
+## Run the Project
 
-## Extra challenges
-- Add exponentiation (`**`) and remainder (`%`).
-- Allow the user to perform another calculation without restarting the program.
+```bash
+python main.py
+```
+
+On systems using `python3`, run `python3 main.py`.
+
+> **Note:** `main.py` is a starter exercise. Complete the TODO sections before expecting the calculator to perform calculations.
+
+## Suggested Test Cases
+
+After implementing the calculator, test each operation with positive and negative numbers, decimal values, and a division-by-zero attempt.
+
+---
+Part of the Code and Coffee beginner Python projects.

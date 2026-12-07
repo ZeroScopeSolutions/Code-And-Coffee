@@ -1,31 +1,47 @@
-# Project 1: Personal Greeting Program
+# Personal Greeting Program
 
-**Difficulty: Beginner**
+A beginner-friendly Python program that asks for a user's name and prints a personalized welcome message for Code and Coffee.
 
-## Goal
-Create a program that asks the user for their name and then prints a personalized greeting.
+## What It Does
 
-## Example run
+1. Prompts the user to enter their name.
+2. Stores the response in the `name` variable.
+3. Uses an f-string to insert the name into a greeting.
 
-~~~text
-What is your name? Alex
-Hello, Alex! Welcome to Code & Coffee.
-~~~
+## Concepts Covered
+
+- Reading user input with `input()`
+- Storing information in a variable
+- Displaying output with `print()`
+- Formatting strings with f-strings
 
 ## Requirements
-- Ask the user to enter their name.
-- Store the response in a variable.
-- Use `print()` to display a greeting that includes their name.
 
-## Starter file
-Open `main.py` and complete the TODO comments.
+- Python 3. No third-party packages are required.
 
-## Concepts to practice
-- `input()`
-- Variables
-- Strings
-- `print()`
+## Run the Project
 
-## Extra challenges
-- Ask for the user's favorite programming language and include it in the greeting.
-- Ask what year they started learning programming and display the answer.
+From this directory, run:
+
+```bash
+python main.py
+```
+
+On systems using `python3`, run `python3 main.py`.
+
+## Example
+
+```text
+What is your name?:
+Alex
+Hello Alex Welcome to Code and Coffee!
+```
+
+## Try It Yourself
+
+- Change the welcome message.
+- Ask for the user's favorite programming language.
+- Include that language in a second personalized message.
+
+---
+Part of the Code and Coffee beginner Python projects.
