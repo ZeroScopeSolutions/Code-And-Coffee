@@ -17,23 +17,17 @@ A beginner-friendly Python program that asks for a user's name and prints a pers
 
 ## Requirements
 
-- Python 3
-
-No third-party packages are required.
+- Python 3. No third-party packages are required.
 
 ## Run the Project
 
-Open a terminal in this project directory and run:
+From this directory, run:
 
 ```bash
 python main.py
 ```
 
-On systems where Python is installed as `python3`, use:
-
-```bash
-python3 main.py
-```
+On systems using `python3`, run `python3 main.py`.
 
 ## Example
 
@@ -47,7 +41,7 @@ Hello Alex Welcome to Code and Coffee!
 
 - Change the welcome message.
 - Ask for the user's favorite programming language.
-- Include the favorite language in a second personalized message.
+- Include that language in a second personalized message.
 
 ---
 Part of the Code and Coffee beginner Python projects.
