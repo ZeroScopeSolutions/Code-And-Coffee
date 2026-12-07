@@ -1,26 +1,51 @@
-# Python Beginner
+# Hello World
 
-Start learning Python with small, hands-on lessons. Each lesson explains the code, shows how to run it, and includes a short practice activity.
+This folder introduces the first step in writing and running a Python program: displaying a message with the built-in `print()` function.
 
-## Projects
+## Project Files
 
-- [Beginner Projects](Projects/README.md) — practice Python with guided challenges.
+| File | Description |
+|---|---|
+| `hello.py` | Minimal Hello World program |
+| `hello_world.py` | Alternate file containing the same introductory example |
+| `01-hello-world.md` | Step-by-step lesson for writing and running the program |
+| `CONCEPTS.md` | Companion reference covering Python types, strings, collections, conditionals, loops, functions, and input/output |
 
-## Lessons
+## Requirements
 
-1. [Hello World](01-hello-world.md) — display your first message in the terminal.
-2. Variables and Data Types — coming next.
+- Python 3
+- No third-party packages
 
-## Runnable examples
+## Run the Examples
 
-- [hello_world.py](hello_world.py) — the Python code from Lesson 01.
+From this directory, run either Python file:
 
-## How to run an example
+```bash
+python hello.py
+```
 
-Open a terminal in this folder and run:
+Or:
 
-~~~bash
+```bash
 python hello_world.py
-~~~
+```
 
-If your system uses python3, run python3 hello_world.py instead.
+On systems using `python3`, replace `python` with `python3`.
+
+## Expected Output
+
+```text
+Hello World
+```
+
+## What You Will Learn
+
+- How to run a Python script
+- How to use `print()` to display text
+- What a string is
+- How to continue exploring basic Python concepts
+
+For the full walkthrough, start with [01-hello-world.md](01-hello-world.md). Use [CONCEPTS.md](CONCEPTS.md) as a companion reference.
+
+---
+Part of the Code and Coffee beginner Python projects.
